@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #9B1B30;
+  --color-on-primary: #FFF8F5;
+  --color-primary-container: #680018;
+  --color-on-primary-container: #FFDADA;
+
+  --color-secondary: #0B3B2E;
+  --color-on-secondary: #E8F5EF;
+  --color-secondary-container: #164A3B;
+  --color-on-secondary-container: #BDEDDA;
+
+  --color-tertiary: #D4AF37;
+  --color-on-tertiary: #1A1404;
+  --color-tertiary-container: #574500;
+  --color-on-tertiary-container: #FFE088;
+
+  --color-accent: #D4AF37;
+  --color-on-accent: #1A1404;
+
+  --color-background: #0B0B0E;
+  --color-on-background: #F5EFE6;
+  --color-surface: #0B0B0E;
+  --color-on-surface: #F5EFE6;
+  --color-surface-container-lowest: #08080A;
+  --color-surface-container-low: #121116;
+  --color-surface-container: #18161D;
+  --color-surface-container-high: #222029;
+  --color-surface-container-highest: #2C2934;
+  --color-on-surface-variant: #C9BFB2;
+
+  --color-outline: #8C8275;
+  --color-outline-variant: #38333D;
+
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-success: #87B5A3;
+  --color-on-success: #06372B;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "PT Sans", sans-serif;
+  --font-body: "PT Sans", sans-serif;
+  --font-label: "PT Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 96px;
+  --spacing-page-margin: 24px;
+}
+
+@layer utilities {
+  .text-display-xl {
+    font-size: 72px;
+    line-height: 76px;
+    letter-spacing: -1.5px;
+    font-weight: 600;
+  }
+  .text-display-xl-mobile {
+    font-size: 32px;
+    line-height: 38px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-display-lg {
+    font-size: 56px;
+    line-height: 62px;
+    letter-spacing: -1px;
+    font-weight: 600;
+  }
+  .text-display-lg-mobile {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-headline-lg {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-headline-lg-mobile {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-headline-md {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.15px;
+    font-weight: 700;
+  }
+  .text-body-lg {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.8px;
+    font-weight: 700;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+  }
+  .text-mono-lg {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+  .text-mono-sm {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.door-card-inner {
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+  transform-style: preserve-3d;
+}
+
+.door-card.is-open .door-card-inner {
+  transform: rotateY(-165deg);
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-card-inner,
+  .transition-transform,
+  .transition-all,
+  .transition-colors {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Twenty-Two — Beryl's 22nd Birthday",
+  "description": "An interactive December advent calendar, milestone chronicle, and keepsake memory gallery celebrating Beryl's 22nd birthday on December 25, 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

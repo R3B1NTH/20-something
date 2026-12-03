@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Twenty-Two Experience (Mobile) — Beryl&#39;s 22nd Birthday</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f95c3f626277f52c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9B1B30',
+        'on-primary': '#FFF8F5',
+        'primary-container': '#680018',
+        'on-primary-container': '#FFDADA',
+        'secondary': '#0B3B2E',
+        'on-secondary': '#E8F5EF',
+        'secondary-container': '#164A3B',
+        'on-secondary-container': '#BDEDDA',
+        'tertiary': '#D4AF37',
+        'on-tertiary': '#1A1404',
+        'tertiary-container': '#574500',
+        'on-tertiary-container': '#FFE088',
+        'accent': '#D4AF37',
+        'on-accent': '#1A1404',
+        'background': '#0B0B0E',
+        'on-background': '#F5EFE6',
+        'surface': '#0B0B0E',
+        'on-surface': '#F5EFE6',
+        'surface-container-lowest': '#08080A',
+        'surface-container-low': '#121116',
+        'surface-container': '#18161D',
+        'surface-container-high': '#222029',
+        'surface-container-highest': '#2C2934',
+        'on-surface-variant': '#C9BFB2',
+        'outline': '#8C8275',
+        'outline-variant': '#38333D',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'success': '#87B5A3',
+        'on-success': '#06372B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'door-flip': '700ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'door-flip': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-flip': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .perspective-1000 { perspective: 1000px; }
+    .door-card-inner { transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1); transform-style: preserve-3d; }
+    .door-card.is-open .door-card-inner { transform: rotateY(-165deg); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Mobile Top Header -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-surface/85 backdrop-blur-md border-b border-outline-variant/60">
+    <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+      <a href="#hero" class="flex items-center gap-gutter-sm">
+        <span class="font-mono text-mono-sm text-accent uppercase" data-design-text-token="mono-sm">25.12.26</span>
+        <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Twenty-Two</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="m-soundtrack-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle celebration soundtrack" class="inline-flex items-center justify-center w-9 h-9 bg-surface-container text-accent border border-outline-variant rounded-full">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+        </button>
+        <button id="m-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 bg-surface-container text-on-surface border border-outline-variant rounded-full">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION A: MOBILE HERO -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between pt-20 pb-gutter-lg px-gutter-md overflow-hidden">
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmpIFQ5983zGc8vN2QlWK_fEc9AKgEueXojKUc6RQb2h0cyte49ZJehT16c7RzZ04w-s0ZGeLqFBhbxwc4P7GV0zpE2cdDEMkj3exb8kx14ReKcSBF4Sj9iecD3U-zZ16GKifmcg8ti-yaGxOGw3kU55bsH4-8nwO2NmAmW6XcdB8jvVhHA94WMEYpZVqMnyHO__adV_hnobtVvqUZXnza0m7r6Hv4yYogqH6MVjKcde_VpYIhvT8LroVbcYoTAJsZ" alt="Ruby and champagne gold Christmas ornament" class="w-full h-full object-cover opacity-35" data-stitch-original-src="6e21f9aefafa332f===../../images/hero_ornament_backdrop.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-surface/90 via-surface/70 to-surface"></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col gap-gutter-md my-auto">
+        <span class="font-mono text-mono-sm text-accent uppercase tracking-widest" data-design-text-token="mono-sm">25.12.2026 — Celebrating Beryl</span>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl-mobile" class="font-display text-display-xl-mobile text-on-surface text-balance">
+          A DECEMBER TO REMEMBER.
+        </h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Twenty-two years. Countless memories. One extraordinary journey.
+        </p>
+
+        <!-- Compact 4-Cell Countdown -->
+        <div aria-label="Countdown to December 25, 2026" class="grid grid-cols-4 gap-gutter-sm pt-gutter-xs">
+          <div class="bg-surface-container-low/90 border border-outline-variant rounded p-gutter-sm flex flex-col items-center">
+            <span id="m-cd-days" class="font-mono text-title-lg text-accent tabular-nums" data-design-text-token="title-lg">22</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Days</span>
+          </div>
+          <div class="bg-surface-container-low/90 border border-outline-variant rounded p-gutter-sm flex flex-col items-center">
+            <span id="m-cd-hours" class="font-mono text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">00</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Hrs</span>
+          </div>
+          <div class="bg-surface-container-low/90 border border-outline-variant rounded p-gutter-sm flex flex-col items-center">
+            <span id="m-cd-minutes" class="font-mono text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">00</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Min</span>
+          </div>
+          <div class="bg-surface-container-low/90 border border-outline-variant rounded p-gutter-sm flex flex-col items-center">
+            <span id="m-cd-seconds" class="font-mono text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">00</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Sec</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+          <a href="#advent" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-3 bg-primary text-on-primary border border-accent/40 rounded font-label text-label-lg uppercase tracking-wider">
+            <span data-design-text-token="label-lg">Open Advent Calendar</span>
+          </a>
+          <a href="#chapter-22" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-5 py-3 bg-surface-container-low text-accent border border-accent/50 rounded font-label text-label-lg uppercase tracking-wider">
+            <span data-design-text-token="label-lg">Read Chapter 22</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="relative z-10 flex items-center justify-between border-t border-outline-variant/60 pt-gutter-sm">
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase" data-design-text-token="mono-sm">Edition XXII</span>
+        <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">south</span>
+      </div>
+    </section>
+
+    <!-- SECTION B: MOBILE ADVENT CALENDAR -->
+    <section id="advent" class="py-16 px-gutter-md border-t border-outline-variant/60">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-sm text-accent uppercase tracking-widest" data-design-text-token="mono-sm">01 — 25 December</span>
+        <h2 class="font-display text-display-lg-mobile text-on-surface" data-design-text-token="display-lg-mobile">The Advent Calendar</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Tap any unlocked door to reveal a surprise, or toggle Preview Mode to test all 25 doors.
+        </p>
+
+        <div class="flex items-center justify-between bg-surface-container-low border border-outline-variant rounded p-gutter-sm mt-gutter-xs">
+          <span id="m-preview-status" class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Calendar Lock Active</span>
+          <button id="m-preview-toggle" type="button" class="px-3 py-1.5 bg-surface-container-high border border-accent/40 text-accent rounded font-label text-label-sm uppercase">
+            <span id="m-preview-label" data-design-text-token="label-sm">Unlock All</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="m-advent-grid" class="grid grid-cols-2 gap-gutter-sm">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+    <!-- SECTION C: MOBILE CHAPTER 22 -->
+    <section id="chapter-22" class="py-16 px-gutter-md bg-surface-container-lowest border-y border-outline-variant/60">
+      <div class="flex flex-col items-center text-center mb-gutter-lg">
+        <span class="font-display font-bold text-[104px] leading-none text-accent select-none">22</span>
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest" data-design-text-token="mono-sm">Chapter Twenty-Two</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-accent uppercase" data-design-text-token="mono-sm">2004 — 2026</span>
+          <h3 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">The Journey So Far</h3>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            [Placeholder for Beryl&#39;s personal reflection — twenty-two winters of memories and milestones.]
+          </p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-accent/40 rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-accent uppercase" data-design-text-token="mono-sm">2026 &amp; Beyond</span>
+          <h3 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">The Best Is Yet To Come</h3>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            [Placeholder for wishes and aspirations for age 22 and beyond.]
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION D: MOBILE MEMORY GALLERY -->
+    <section id="gallery" class="py-16 px-gutter-md">
+      <div class="flex flex-col gap-gutter-xs mb-gutter-lg">
+        <span class="font-mono text-mono-sm text-accent uppercase tracking-widest" data-design-text-token="mono-sm">Curated Archive</span>
+        <h2 class="font-display text-display-lg-mobile text-on-surface" data-design-text-token="display-lg-mobile">Memory Gallery</h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article class="bg-surface-container-low border border-outline-variant rounded-md overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9SKwtY2jkT8I7hJw4eeUkS1vF5SkgxCNXY0tksDDnJoBpXrFQ9KTVMm6ReTVOPesLV3TR8eJWlTV7O7ilGWmKPbYDAk1rw6AJoZjg7FD-CrzUQ0ehKlEkLeo5f6JeukTsOILmv2ydG2u-bI6Dkj0vbTANJ10RsU_SQtepLmGLgAJkfm5eD7vitDIkCmB29LMW_D8TYaYO9lfAHToCY_DYNfVwYOn1yv7x-WdHeOh5cDqJhqoDw_lCWh_vhOdSJTI" alt="Winter conservatory placeholder" class="w-full h-64 object-cover" data-stitch-original-src="0db6eaab6f5ca0e0===../../images/memory_winter_evening.jpg">
+          <div class="p-gutter-md">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Winter Conservatory</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Placeholder — Favorite winter evening</p>
+          </div>
+        </article>
+        <article class="bg-surface-container-low border border-outline-variant rounded-md overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDF9Nh8u8I2iE5jtiJcznK1GHBNLqAcJKIDTCqhdsrPoo5zhEnPphOqTLSQJxdPV-WRiCQhjFMJEQcnQMjc1Qhk_rK_Ge9Bh8EIpUtVgCKawsI5CAQV_0wlmCBsW3Ur0stYxedCAQcOU7NNaeHdR-pUk7g-Tld7N5igzUJ0NL0TtwOvVd3BuUA-9skRNDxkNDu-_Dbk5PvLLZzIauukJj67XY9bgkWrEs5x6MMoxXYJA7lbTUojoiZowPCY_KVkkMaP" alt="Champagne toast placeholder" class="w-full h-56 object-cover" data-stitch-original-src="6c0949455e57d25a===../../images/memory_champagne_toast.jpg">
+          <div class="p-gutter-md">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Midnight Toast</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Placeholder — Celebration with friends</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION E: MOBILE GRAND REVEAL -->
+    <section id="reveal" class="py-16 px-gutter-md bg-surface-container-lowest border-t border-accent/40 text-center">
+      <div class="flex flex-col items-center gap-gutter-md">
+        <span class="font-mono text-mono-sm text-accent uppercase tracking-widest" data-design-text-token="mono-sm">25 December 2026</span>
+        <h2 class="font-display text-display-xl-mobile text-on-surface" data-design-text-token="display-xl-mobile">Happy 22nd Birthday, Beryl.</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          [Placeholder for the special final birthday message celebrating twenty-two luminous years.]
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <dialog id="m-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="m-drawer-title" class="bg-surface-container-lowest text-on-surface border-l border-outline-variant p-gutter-lg w-72 max-w-full min-h-screen ml-auto m-0">
+    <header class="flex items-center justify-between pb-gutter-md mb-gutter-lg border-b border-outline-variant">
+      <h2 id="m-drawer-title" class="font-headline text-headline-md text-accent" data-design-text-token="headline-md">Twenty-Two</h2>
+      <button id="m-drawer-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-md">
+      <a href="#hero" class="m-nav-link font-label text-label-lg text-on-surface uppercase tracking-wider">Overview</a>
+      <a href="#advent" class="m-nav-link font-label text-label-lg text-on-surface uppercase tracking-wider">Advent Calendar</a>
+      <a href="#chapter-22" class="m-nav-link font-label text-label-lg text-on-surface uppercase tracking-wider">Chapter 22</a>
+      <a href="#gallery" class="m-nav-link font-label text-label-lg text-on-surface uppercase tracking-wider">Memory Gallery</a>
+      <a href="#reveal" class="m-nav-link font-label text-label-lg text-accent uppercase tracking-wider">December 25 Reveal</a>
+    </nav>
+  </dialog>
+
+  <!-- MOBILE ADVENT SURPRISE MODAL -->
+  <dialog id="m-advent-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="m-advent-title" class="bg-surface-container-low text-on-surface border border-accent/40 rounded-lg p-gutter-lg max-w-sm w-full backdrop:bg-surface/85">
+    <header class="flex items-start justify-between gap-gutter-sm mb-gutter-sm">
+      <div>
+        <p id="m-advent-date" class="font-mono text-mono-sm text-accent uppercase" data-design-text-token="mono-sm">01 December 2026</p>
+        <h2 id="m-advent-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Door 01</h2>
+      </div>
+      <button id="m-advent-close" type="button" aria-label="Close surprise" class="inline-flex items-center justify-center w-8 h-8 rounded-full border border-outline-variant text-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <p id="m-advent-text" class="font-body text-body-md text-on-surface-variant mb-gutter-md" data-design-text-token="body-md"></p>
+  </dialog>
+
+  <script>
+    (function () {
+      const targetDate = new Date('2026-12-25T00:00:00').getTime();
+      function updateCD() {
+        const diff = Math.max(0, targetDate - Date.now());
+        document.getElementById('m-cd-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('m-cd-hours').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+        document.getElementById('m-cd-minutes').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        document.getElementById('m-cd-seconds').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+      }
+      updateCD(); setInterval(updateCD, 1000);
+
+      const drawer = document.getElementById('m-drawer');
+      document.getElementById('m-menu-btn')?.addEventListener('click', () => drawer.showModal());
+      document.getElementById('m-drawer-close')?.addEventListener('click', () => drawer.close());
+      document.querySelectorAll('.m-nav-link').forEach((a) => a.addEventListener('click', () => drawer.close()));
+
+      let previewMode = false;
+      const now = new Date();
+      const currentDecDay = (now.getFullYear() === 2026 && now.getMonth() === 11) ? now.getDate() : 3;
+      const grid = document.getElementById('m-advent-grid');
+      const modal = document.getElementById('m-advent-modal');
+
+      function renderMobileDoors() {
+        grid.innerHTML = '';
+        for (let day = 1; day <= 25; day++) {
+          const unlocked = previewMode || day <= currentDecDay;
+          const isBirthday = day === 25;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `${isBirthday ? 'col-span-2 bg-primary border-accent/70' : (unlocked ? 'bg-secondary/70 border-accent/40' : 'bg-surface-container-low border-outline-variant')} border rounded p-gutter-md text-left flex flex-col justify-between min-h-[100px]`;
+          btn.innerHTML = `
+            <div class="flex items-center justify-between w-full">
+              <span class="font-mono text-mono-lg text-accent" data-design-text-token="mono-lg">${String(day).padStart(2, '0')}</span>
+              <span class="material-symbols-outlined text-title-md ${unlocked ? 'text-accent' : 'text-outline'}" aria-hidden="true">${isBirthday ? 'celebration' : (unlocked ? 'lock_open' : 'lock')}</span>
+            </div>
+            <span class="font-label text-label-sm uppercase ${isBirthday ? 'text-on-primary' : 'text-on-surface-variant'}" data-design-text-token="label-sm">${isBirthday ? 'Grand Reveal' : (unlocked ? 'Tap to Open' : `Dec ${day}`)}</span>
+          `;
+          btn.addEventListener('click', () => {
+            if (!unlocked) {
+              previewMode = true;
+              document.getElementById('m-preview-status').textContent = 'All 25 Doors Unlocked';
+              document.getElementById('m-preview-label').textContent = 'Lock Future';
+              renderMobileDoors();
+              return;
+            }
+            document.getElementById('m-advent-date').textContent = `${String(day).padStart(2, '0')} December 2026`;
+            document.getElementById('m-advent-title').textContent = isBirthday ? 'Door 25 — Grand Reveal' : `Door ${String(day).padStart(2, '0')}`;
+            document.getElementById('m-advent-text').textContent = `[Placeholder for Beryl's Day ${day} personal message or memory.]`;
+            modal.showModal();
+          });
+          grid.appendChild(btn);
+        }
+      }
+      document.getElementById('m-advent-close')?.addEventListener('click', () => modal.close());
+      document.getElementById('m-preview-toggle')?.addEventListener('click', () => {
+        previewMode = !previewMode;
+        document.getElementById('m-preview-status').textContent = previewMode ? 'All 25 Doors Unlocked' : 'Calendar Lock Active';
+        document.getElementById('m-preview-label').textContent = previewMode ? 'Lock Future' : 'Unlock All';
+        renderMobileDoors();
+      });
+      renderMobileDoors();
+    })();
+  </script>
+
+
+</body></html>
